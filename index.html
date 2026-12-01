@@ -58,6 +58,7 @@ transform:scale(1.14);clip-path:inset(10% 8% 10% 8%);transition:transform 2.4s c
 #apertura .img-apre{transform-origin:28% 100%;transform:scale(1.34)}
 #apertura .foto.in .img-apre{transform:scale(1.2)}
 @media(min-width:900px){#apertura .img-apre{transform:scale(1.14)}#apertura .foto.in .img-apre{transform:scale(1)}}
+@media(min-width:900px) and (orientation:landscape){#apertura .img-apre{object-position:50% 12%!important}#apertura .foto{padding-bottom:96px}#apertura h1{max-width:none;font-size:clamp(24px,2.5vw,38px);letter-spacing:.2em;line-height:1.25}#apertura .label{margin-bottom:10px}}
 .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0b99 0%,transparent 28%,transparent 45%,#0b0b0b 96%)}
 .foto>*:not(img){position:relative;z-index:1}
 .foto.centro{justify-content:flex-start;padding:22svh 8vw 0}
